@@ -1,0 +1,14 @@
+C:\Users\h123\source\repos\lab8-hw\lab8-hw\bin\Debug\net9.0\lab8-hw.exe
+C:\Users\h123\source\repos\lab8-hw\lab8-hw\bin\Debug\net9.0\lab8-hw.deps.json
+C:\Users\h123\source\repos\lab8-hw\lab8-hw\bin\Debug\net9.0\lab8-hw.runtimeconfig.json
+C:\Users\h123\source\repos\lab8-hw\lab8-hw\bin\Debug\net9.0\lab8-hw.dll
+C:\Users\h123\source\repos\lab8-hw\lab8-hw\bin\Debug\net9.0\lab8-hw.pdb
+C:\Users\h123\source\repos\lab8-hw\lab8-hw\obj\Debug\net9.0\lab8-hw.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\h123\source\repos\lab8-hw\lab8-hw\obj\Debug\net9.0\lab8-hw.AssemblyInfoInputs.cache
+C:\Users\h123\source\repos\lab8-hw\lab8-hw\obj\Debug\net9.0\lab8-hw.AssemblyInfo.cs
+C:\Users\h123\source\repos\lab8-hw\lab8-hw\obj\Debug\net9.0\lab8-hw.csproj.CoreCompileInputs.cache
+C:\Users\h123\source\repos\lab8-hw\lab8-hw\obj\Debug\net9.0\lab8-hw.dll
+C:\Users\h123\source\repos\lab8-hw\lab8-hw\obj\Debug\net9.0\refint\lab8-hw.dll
+C:\Users\h123\source\repos\lab8-hw\lab8-hw\obj\Debug\net9.0\lab8-hw.pdb
+C:\Users\h123\source\repos\lab8-hw\lab8-hw\obj\Debug\net9.0\lab8-hw.genruntimeconfig.cache
+C:\Users\h123\source\repos\lab8-hw\lab8-hw\obj\Debug\net9.0\ref\lab8-hw.dll
